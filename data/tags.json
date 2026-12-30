@@ -144,16 +144,6 @@
       "autoSave": ""
     },
     {
-      "href": "/lista/calendar?start=2026-01-01&end=2026-12-31&calendars=Regional+Faina",
-      "title": "Calendário Faina 2026",
-      "description": "Calendário Regional Faina 2026",
-      "group": "Regional Faina",
-      "fixed": true,
-      "icon": "la la-calendar",
-      "updated": "2025-12-08T03:00:00Z",
-      "autoSave": ""
-    },
-    {
       "href": "/lista/calendar?start=2027-01-01&end=2027-12-31&calendars=Regional+Faina",
       "title": "Calendário Faina 2027",
       "description": "Calendário Regional Faina 2027",
@@ -161,6 +151,16 @@
       "fixed": true,
       "icon": "la la-calendar",
       "updated": "2026-11-24T00:00:00Z",
+      "autoSave": ""
+    },
+    {
+      "href": "/lista/calendar?start=2027-01-01&end=2027-12-31&calendars=Regional+Goiânia",
+      "title": "Calendário Goiânia 2027",
+      "description": "Calendário Regional Goiânia 2027",
+      "group": "Regional Goiânia",
+      "fixed": true,
+      "icon": "la la-calendar",
+      "updated": "2026-12-30T03:00:00Z",
       "autoSave": ""
     },
     {
